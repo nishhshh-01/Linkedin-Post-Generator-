@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PostPilot AI | LinkedIn Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="glass-container">
+       <header>
+    <i class="fa-solid fa-microchip logo-icon"></i>
+    <h1>PostPilot <span>Pro</span></h1>
+    <p>Your local AI companion for viral content</p>
+</header>
+        
+        <div class="input-group">
+            <label><i class="fa-solid fa-pen-nib"></i> Topic or Idea</label>
+            <textarea id="topic" placeholder="e.g. I just completed my first local AI project using Ollama and Node.js..."></textarea>
+        </div>
+        
+        <div class="input-group">
+            <label><i class="fa-solid fa-wand-magic-sparkles"></i> Select Tone</label>
+            <select id="tone">
+                <option value="Professional & Thoughtful">👔 Professional</option>
+                <option value="Inspirational Storytelling">📖 Storytelling</option>
+                <option value="Educational & Insightful">🎓 Educational</option>
+                <option value="Witty & Engaging">⚡ Witty</option>
+            </select>
+        </div>
+
+        <button id="gen-btn" onclick="generatePost()">
+            <span id="btn-text">Generate Content</span>
+            <div id="loader" class="hidden-loader"></div>
+        </button>
+
+        <div id="result-container" class="hidden">
+            <div class="result-header">
+                <span><i class="fa-solid fa-check-circle"></i> Generated Preview</span>
+                <button class="copy-icon-btn" onclick="copyPost()" title="Copy to clipboard">
+                    <i class="fa-regular fa-copy"></i>
+                </button>
+            </div>
+            <div id="output"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
